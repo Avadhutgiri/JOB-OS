@@ -1,0 +1,19 @@
+from enum import Enum
+
+
+class EventType(str, Enum):
+    JOB_FOUND = "JOB_FOUND"
+    JOB_PARSED = "JOB_PARSED"
+    JOB_ANALYZED = "JOB_ANALYZED"
+    JOB_SHORTLISTED = "JOB_SHORTLISTED"
+    APPLICATION_SUBMITTED = "APPLICATION_SUBMITTED"
+    RECRUITER_CONTACTED = "RECRUITER_CONTACTED"
+    INTERVIEW_RECEIVED = "INTERVIEW_RECEIVED"
+    OFFER_RECEIVED = "OFFER_RECEIVED"
+
+
+class EntityType(str, Enum):
+    JOB = "job"
+    ANALYSIS = "analysis"
+    APPLICATION = "application"
+    PROFILE = "profile"

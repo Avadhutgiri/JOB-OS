@@ -1,0 +1,41 @@
+[tool.poetry]
+name = "job-os"
+version = "0.1.0"
+description = "Production-grade AI-powered Career Operating System backend"
+authors = ["GitHub Copilot"]
+readme = "README.md"
+packages = [{ include = "backend" }]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.115.6"
+uvicorn = { version = "^0.34.0", extras = ["standard"] }
+sqlalchemy = { version = "^2.0.36", extras = ["asyncio"] }
+asyncpg = "^0.30.0"
+psycopg2-binary = "^2.9.7"
+alembic = "^1.14.0"
+pydantic = "^2.10.4"
+pydantic-settings = "^2.7.0"
+redis = "^5.2.1"
+orjson = "^3.10.12"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.4"
+pytest-asyncio = "^0.25.0"
+httpx = "^0.28.1"
+ruff = "^0.8.4"
+
+[tool.poetry.scripts]
+job-os = "backend.main:main"
+
+[build-system]
+requires = ["poetry-core>=1.9.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["backend/tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

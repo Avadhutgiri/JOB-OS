@@ -1,0 +1,61 @@
+{
+  "personal_info": {
+    "full_name": "Jordan Lee",
+    "headline": "Platform engineer focused on interview-grade career positioning",
+    "location": "New York, NY",
+    "email": "jordan.lee@example.com",
+    "phone": "+1-555-0100",
+    "website": "https://jordanlee.dev",
+    "linkedin": "https://www.linkedin.com/in/jordanlee",
+    "github": "https://github.com/jordanlee"
+  },
+  "skills": [
+    {
+      "name": "Backend",
+      "skills": ["Python", "FastAPI", "SQLAlchemy", "PostgreSQL", "Redis"]
+    },
+    {
+      "name": "Platform",
+      "skills": ["Docker", "CI/CD", "Observability", "System Design"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Career OS Foundation",
+      "description": "Built an event-driven system to rank roles by interview probability.",
+      "url": "https://example.com/career-os",
+      "technologies": ["FastAPI", "PostgreSQL", "SQLAlchemy"],
+      "highlights": ["Event-first architecture", "Typed profile validation"]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Acme Corp",
+      "role": "Senior Backend Engineer",
+      "location": "New York, NY",
+      "start_date": "2022-04-01",
+      "end_date": null,
+      "current": true,
+      "achievements": ["Reduced API latency by 35%", "Launched async data pipeline"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "State University",
+      "degree": "B.S. Computer Science",
+      "field_of_study": "Computer Science",
+      "start_date": "2014-09-01",
+      "end_date": "2018-05-31",
+      "achievements": ["Magna cum laude"]
+    }
+  ],
+  "preferences": {
+    "target_roles": ["Senior Backend Engineer", "Platform Engineer"],
+    "locations": ["New York, NY", "Remote"],
+    "remote_preference": "hybrid",
+    "industries": ["AI", "Developer Tools", "B2B SaaS"],
+    "company_sizes": ["Series B", "Series C", "Public"],
+    "salary_min": 180000,
+    "salary_max": 260000
+  }
+}
